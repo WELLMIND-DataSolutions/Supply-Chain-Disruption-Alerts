@@ -1,4 +1,4 @@
-# SupplyGuard — Supply Chain Disruption Alert System
+## SupplyGuard — Supply Chain Disruption Alert System
 
 SupplyGuard is an end-to-end predictive risk-monitoring platform designed to shift procurement workflows from reactive damage control to proactive asset management. By evaluating real-time operational data and categorical environmental hazard signals, the system outputs a continuous risk score from 0 to 100, allowing supply chain managers to identify upcoming supplier failures before production lines stall.
 
