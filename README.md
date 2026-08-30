@@ -8,8 +8,7 @@ The system evaluates operational health metrics and environmental risk signals t
 
 ## Dashboard
 
-  <img src="docs/screenshots/supply application.png" alt="SupplyGuard Dashboard" width="100%"/>
-
+![SupplyGuard Dashboard](supply%20application.png)
 
 ## Aim
 
@@ -34,8 +33,7 @@ The system evaluates operational health metrics and environmental risk signals t
 
 ## Risk Checker
 
-  <img src="docs/screenshots/risk checker.png" alt="SupplyGuard Risk Checker" width="100%"/>
-
+![SupplyGuard Dashboard](risk%20checker.png)
 ## Benefits
 
 - **Early Disruption Detection** — Identifies potential supplier problems before production is affected
@@ -98,8 +96,7 @@ The resulting risk level helps supply chain managers determine the appropriate r
 
 ## Supplier Risk Monitoring
 
-  <img src="docs/screenshots/risk scoring.png" alt="SupplyGuard Risk Scoring" width="100%"/>
-
+![SupplyGuard Dashboard](risk%20scoring.png)
 ## Project Goal
 
 The goal of **SupplyGuard** is to transform operational and environmental risk signals into an understandable predictive score that enables supply chain teams to identify potential disruptions early and take proactive action.
