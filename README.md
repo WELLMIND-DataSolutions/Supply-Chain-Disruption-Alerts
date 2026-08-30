@@ -114,8 +114,4 @@ The goal of **SupplyGuard** is to transform operational and environmental risk s
 - **Machine Learning:** Scikit-Learn
 - **Data Processing:** Pandas, NumPy
 
----
 
-## Workflow Diagram
-
-![SupplyGuard Supply Chain Disruption Workflow](docs/workflow.png)
