@@ -8,7 +8,8 @@ The system evaluates operational health metrics and environmental risk signals t
 
 ## Dashboard
 
-![SupplyGuard Dashboard](docs/screenshots/supply%20application.png)
+  <img src="docs/screenshots/supply application.png" alt="SupplyGuard Dashboard" width="100%"/>
+
 
 ## Aim
 
@@ -33,7 +34,7 @@ The system evaluates operational health metrics and environmental risk signals t
 
 ## Risk Checker
 
-![SupplyGuard Risk Checker](docs/screenshots/risk%20checker.png)
+  <img src="docs/screenshots/risk checker.png" alt="SupplyGuard Risk Checker" width="100%"/>
 
 ## Benefits
 
@@ -97,7 +98,7 @@ The resulting risk level helps supply chain managers determine the appropriate r
 
 ## Supplier Risk Monitoring
 
-![SupplyGuard Supplier Risk Monitoring](docs/screenshots/risk%20scoring.png)
+  <img src="docs/screenshots/risk scoring.png" alt="SupplyGuard Risk Scoring" width="100%"/>
 
 ## Project Goal
 
