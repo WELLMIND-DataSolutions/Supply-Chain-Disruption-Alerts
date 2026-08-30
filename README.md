@@ -105,13 +105,4 @@ The goal of **SupplyGuard** is to transform operational and environmental risk s
 
 > **Risk Signals → Predict Disruption → Generate Risk Score → Classify Risk → Take Proactive Action**
 
----
-
-## Technology
-
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Backend:** Python, Flask
-- **Machine Learning:** Scikit-Learn
-- **Data Processing:** Pandas, NumPy
-
 
