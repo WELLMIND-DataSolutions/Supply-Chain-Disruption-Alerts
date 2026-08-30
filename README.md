@@ -1,50 +1,121 @@
-## SupplyGuard — Supply Chain Disruption Alert System
+# SupplyGuard Supply Chain Disruption Alert System
+![Workflow Diagram](workflow.jpeg)
+## Overview
 
-SupplyGuard is an end-to-end predictive risk-monitoring platform designed to shift procurement workflows from reactive damage control to proactive asset management. By evaluating real-time operational data and categorical environmental hazard signals, the system outputs a continuous risk score from 0 to 100, allowing supply chain managers to identify upcoming supplier failures before production lines stall.
+**SupplyGuard** is an end-to-end predictive risk-monitoring system designed to help supply chain managers identify potential supplier disruptions before they impact production.
 
-## 🚀 Core Objective
-Traditional supply chains suffer from a "reactive lag"—disruptions are only noticed after a shipment is delayed or fails. SupplyGuard fixes this bottleneck by providing an automated, predictive warning engine that calculates precise risk thresholds, giving companies a strategic lead-time window to coordinate alternate logistics routing.
+The system evaluates operational health metrics and environmental risk signals to generate a continuous **0–100 disruption risk score**, allowing procurement teams to move from reactive disruption management toward proactive risk monitoring.
 
-## 🧠 Machine Learning & Architecture
-The predictive core is powered by a **Logistic Regression** classifier optimized to compute disruption probabilities via an S-shaped Sigmoid curve. 
+## Dashboard
 
-### Feature Space Evaluation
-* **Continuous Operational Metrics:** Tracks internal health parameters like the **KG Score** (manufacturing precision tolerances and quality defects) and the **Emergency Score** (facility backlogs or sudden on-site resource scarcities).
-* **Categorical Environmental Flags:** Binary indicators (0 or 1) tracking real-time regional or digital anomalies: Twitter Alerts, Weather Risks, Economic Risks, Geo-Political Risks, and Technical Infrastructure Failures.
+![SupplyGuard Dashboard](docs/screenshots/supply%20application.png)
 
----
+## Aim
 
-## 📊 Model Performance Summary
-The predictive engine was validated against an offline dataset split consisting of 480 training samples and 120 testing samples, achieving exceptional statistical boundaries:
-
-* **Overall Accuracy:** 95.00%
-* **Precision (Positive Predictive Value):** 97.30%
-* **Recall (Sensitivity / Detection Rate):** 94.74%
-* **F1-Score:** 0.9600
-* **ROC-AUC Engine:** 0.9913
-
-### Test Set Confusion Matrix
-* **True Positives (TP):** 72 (Correctly flagged risky suppliers)
-* **True Negatives (TN):** 42 (Correctly identified stable assets)
-* **False Positives (FP):** 2 (Safe suppliers flagged as high-risk)
-* **False Negatives (FN):** 4 (Risky suppliers missed by the model)
+- Predict potential supply chain and supplier disruptions
+- Generate a continuous disruption risk score from 0 to 100
+- Identify operational and environmental factors contributing to disruption risk
+- Provide early warnings before production lines are affected
+- Support proactive procurement and contingency planning
+- Help supply chain teams prioritize high-risk suppliers
 
 ---
 
-## ⚙️ Operational Risk Thresholds
-To turn mathematical probability curves into intuitive management decisions, the application splits live risk scores into three operational tiers:
+## Key Features
 
-* 🟢 **Low Risk (0.0 to 44.9):** Supplier is completely healthy and stable. Continue standard routine monitoring.
-* 🟡 **Medium Risk (45.0 to 69.9):** Emerging operational strain or environmental threats. High priority watch status; begin verifying alternative backup inventories.
-* 🔴 **High Risk (70.0 to 100.0):** Critical danger zone. Immediate deployment of contingency sourcing and fallback shipping routes to protect the manufacturing line.
+- **Predictive Risk Scoring** — Generates a continuous supplier disruption risk score from 0–100
+- **Operational Risk Analysis** — Evaluates KG Score and Emergency Score to identify internal operational stress
+- **Environmental Risk Monitoring** — Considers weather, economic, geopolitical, technical, and social-alert signals
+- **Disruption Prediction** — Uses Logistic Regression to calculate disruption probability
+- **Risk Classification** — Categorizes suppliers into Low, Medium, and High Risk
+- **Early Warning System** — Identifies potential supplier failures before major operational impact
+- **Contingency Support** — Provides risk-based signals for alternate sourcing and logistics planning
+
+## Risk Checker
+
+![SupplyGuard Risk Checker](docs/screenshots/risk%20checker.png)
+
+## Benefits
+
+- **Early Disruption Detection** — Identifies potential supplier problems before production is affected
+- **Proactive Risk Management** — Helps teams act before disruptions become critical
+- **Better Supplier Monitoring** — Provides a continuous view of supplier risk
+- **Faster Decision Making** — Converts multiple risk signals into a simple risk score
+- **Reduced Operational Impact** — Supports early contingency and alternative sourcing decisions
+- **Improved Supply Chain Resilience** — Helps organizations prepare for potential disruptions
 
 ---
 
-## 🛠️ Project Stack & Installation
+## Workflow
 
-### Tech Stack
-* **Frontend:** HTML5, CSS3, JavaScript (Vanilla ES6)
-* **Backend:** Python, Flask API
-* **Data Science Suite:** Scikit-Learn, Pandas, NumPy
+The system follows this overall process:
+
+**Operational & Environmental Data → Data Processing → Risk Feature Analysis → Logistic Regression Model → Disruption Probability → Risk Score → Risk Classification → Supply Chain Action**
+
+### Workflow Steps
+
+**1. Data Collection**  
+The system receives operational and environmental risk indicators related to suppliers and facilities.
+
+**2. Data Processing**  
+The input data is prepared and converted into the features required by the predictive model.
+
+**3. Risk Feature Analysis**  
+The system evaluates operational metrics including **KG Score** and **Emergency Score**, along with categorical risk signals such as:
+
+- Twitter Alerts
+- Weather Risks
+- Economic Risks
+- Geo-Political Risks
+- Technical Infrastructure Failures
+
+**4. Risk Prediction**  
+A **Logistic Regression** classifier calculates the probability of a potential supply chain disruption using the available risk indicators.
+
+**5. Risk Score Generation**  
+The predicted probability is converted into a continuous **0–100 risk score**.
+
+**6. Risk Classification**  
+The supplier is categorized into Low, Medium, or High Risk based on the operational thresholds.
+
+**7. Supply Chain Action**  
+The resulting risk level helps supply chain managers determine the appropriate response, such as routine monitoring, backup inventory verification, or contingency sourcing.
+
+---
 
 
+## Use Cases
+
+- Supplier risk monitoring
+- Supply chain disruption prediction
+- Procurement risk management
+- Early warning systems
+- Contingency sourcing
+- Logistics risk monitoring
+- Supplier prioritization
+- Supply chain resilience planning
+
+## Supplier Risk Monitoring
+
+![SupplyGuard Supplier Risk Monitoring](docs/screenshots/risk%20scoring.png)
+
+## Project Goal
+
+The goal of **SupplyGuard** is to transform operational and environmental risk signals into an understandable predictive score that enables supply chain teams to identify potential disruptions early and take proactive action.
+
+> **Risk Signals → Predict Disruption → Generate Risk Score → Classify Risk → Take Proactive Action**
+
+---
+
+## Technology
+
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Backend:** Python, Flask
+- **Machine Learning:** Scikit-Learn
+- **Data Processing:** Pandas, NumPy
+
+---
+
+## Workflow Diagram
+
+![SupplyGuard Supply Chain Disruption Workflow](docs/workflow.png)
